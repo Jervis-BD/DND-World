@@ -1,0 +1,6 @@
+
+The Harengon are a tribalistic race of hare folk. Their exact origin is unknown, Many speculate a connection to the feywild due to their fantastical nature but little evidence has been uncovered to support this notion. Their warriors are renown across the planes for their battle prowess, often working as mercenaries or simply existing as marauders. You can find groups of Harengon across the realms, occasionally traveling in caravans across empires, as raiders and occasionally in roaming tribes.
+
+The Harengon are also considered to be unnaturally good trackers, seemingly able to find their kind wherever they exist in the world, for this and their exceptial martial abilities they are sought after as personal guards of many notable figures, they are one of the few races that are said to be able to find their way back to a trail after getting lost in the great swamp of Milteid.
+
+There is a Legend of a great Harengon warrior who has lived since ancient times guarding the entrance to a cave which holds within a key piece to finding a great treasure. Some believe that they are the chosen of some Deity, others dismiss their existence outright. Many warriors dream of one day locating this great warrior, either for the prize or simply for the glory of defeating on the most legendary single combatants in recorded history.

@@ -1,0 +1,4 @@
+
+Steincross is a small motte and bailey fort town. It has got all the basic amenities, and primarily exports stone and Iron mined in the hills and woods surrounding the town. The minor lord of the region resides in the fort, along with a tiny adventurers guild office with a single clerk. Not many adventuring groups operate out of this town, but there are occasional groups passing through or who are hailed on request. There's a small town guard who both guard the fort, provide basic policing and keep watch for threats beyond the towns wooden walls. The main road leading out of town meanders along meeting a few other villages and crosses the Thaen river after merging with greater roads in the region.
+
+### [[Steincross Innkeeper]]
